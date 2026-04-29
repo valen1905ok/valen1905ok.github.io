@@ -1,0 +1,83 @@
+body{
+    color: #e8bcbc;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+    
+
+
+
+h1{
+    color:#B81212;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    text-decoration: underline;
+    letter-spacing: 3px;
+    line: height 2px;
+    font-size: 50px ;
+
+}
+
+li
+p{
+    color:#B81212;
+}
+
+.parrafo_con_color{
+    color:#B81212;
+}
+
+li{
+    display: inline;
+}
+
+.card{
+    background-color: #B81212;
+    width: 300px;
+    border: 10px solid;
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+    margin: 25px;
+
+}
+
+
+.card img{
+    max-width:  100%;
+}
+
+.contenedor_padre{
+    background-color: #e8bcbc;
+    display: flex;
+    height: 700px ;
+    align-items: center;
+    justify-content:space-evenly;
+    max: width 1200px; 
+    margin:0 auto ;
+}
+
+
+
+ @media screen and ( max-width:740px){
+  header{
+     flex-direction: column;
+     align-items: start;
+  }
+ }
+    
+    h1{
+     font: size 25px;
+    }
+
+   li{
+     display:block;
+   }
+    
+ 
+
